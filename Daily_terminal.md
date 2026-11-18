@@ -1475,3 +1475,13 @@ sensors amdgpu-pci-0500
 sudo apt-get install hddtemp
 sudo hddtemp /dev/sda     
 ```
+
+
+### ubuntu get cpus name and number
+
+```
+# https://askubuntu.com/questions/26393/getting-processor-information
+cat /proc/cpuinfo  | grep 'name'| uniq
+cat /proc/cpuinfo  | grep process| wc -l
+```
+
