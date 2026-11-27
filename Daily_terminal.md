@@ -1485,3 +1485,15 @@ cat /proc/cpuinfo  | grep 'name'| uniq
 cat /proc/cpuinfo  | grep process| wc -l
 ```
 
+
+### restore systemd-resolved 
+
+```
+sudo rm /etc/systemd/resolved.conf   
+sudo rm -f /etc/resolv.conf
+sudo ln -sf /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf   
+sudo systemctl restart systemd-resolved
+sudo systemctl enable systemd-resolved   
+systemctl status systemd-resolved
+resolvectl query google.com
+```
