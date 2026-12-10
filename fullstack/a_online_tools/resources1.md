@@ -1209,48 +1209,46 @@ https://paywallreader.com/
 
 ### Language Tools
 
-
-https://languagetool.org/de/rechtschreibpruefung-deutsch
-https://languagetool.org/
-https://www.deepl.com/en/translator
-https://ahrefs.com/writing-tools/paragraph-rewriter
-https://anythingtranslate.com/translators/informal-german-translator/
-
-
-https://translate.glosbe.com/en-it
-https://www.online-translator.com/translation/english-italian?text=
-https://laratranslate.com/translate?text=
-https://translate.yandex.com/en/
-https://www.deepl.com/en/translator/l/it/en
-https://www.translate.eu/english/italian-english/
-https://translate.google.it/
-https://www.onlinetranslationpro.com/english-to-italian-translation
+- https://languagetool.org/de/rechtschreibpruefung-deutsch
+- https://languagetool.org/
+- https://www.deepl.com/en/translator
+- https://ahrefs.com/writing-tools/paragraph-rewriter
+- https://anythingtranslate.com/translators/informal-german-translator/
+- https://translate.glosbe.com/en-it
+- https://www.online-translator.com/translation/english-italian?text=
+- https://laratranslate.com/translate?text=
+- https://translate.yandex.com/en/
+- https://www.deepl.com/en/translator/l/it/en
+- https://www.translate.eu/english/italian-english/
+- https://translate.google.it/
+- https://www.onlinetranslationpro.com/english-to-italian-translation
 
 
 ------------------------------------------------------------------
 
 ### YouTube get thumbnail
 
-
-http://www.get-youtube-thumbnail.com/
+- http://www.get-youtube-thumbnail.com/
 
 ------------------------------------------------------------------
 
-### ASCII-Emoticons
+### ASCII-Emoticons \_(ツ)_/¯
 
-¯\_(ツ)_/¯
-https://emojicombos.com/ASCII-Emoticons
-https://emojidb.org/ascii-emoticons-emojis
-
+- https://emojicombos.com/ASCII-Emoticons
+- https://emojidb.org/ascii-emoticons-emojis
 
 
 ### Virtual piano
 
 B3    F#4
-https://www.onlinepianist.com/virtual-piano
-https://virtualpiano.net/
-https://virtualpiano.online/
+
+- https://www.onlinepianist.com/virtual-piano
+- https://virtualpiano.net/
+- https://virtualpiano.online/
 
 
+### audio hosting
 
-
+- https://vocaroo.com/?lng=de
+- https://clyp.it/premium-pricing
+- https://securesha.re/
