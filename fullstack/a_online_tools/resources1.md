@@ -1252,3 +1252,26 @@ B3    F#4
 - https://vocaroo.com/?lng=de
 - https://clyp.it/premium-pricing
 - https://securesha.re/
+
+### audio converting
+
+- https://cloudconvert.com/mp4-to-mp3
+- https://basicpitch.spotify.com/
+- https://convert.town/audio-to-midi
+
+
+### interactive circle of fifths
+
+- https://chordchord.com/circle-of-fifths
+- https://motifkit.com/circle-of-fifths-chord-progressions/
+- https://interactivecircleoffifths.com/
+- https://virtualinstruments.net/de/circle-of-fifths.html
+- https://www.tonegym.co/tool/item?id=circle-of-fifths
+- https://www.musicca.com/circle-of-fifths
+- https://www.musicca.com/piano
+- https://muted.io/circle-of-fifths/
+- https://tomplay.com/de/piano-chords/bb-maj7?notation=am
+- https://www.pianochord.org/sound-library.html
+- https://www.keyboardweb.de/bbdur-bbmajor-keyboard-chord/
+- https://www.skoove.com/en/tools/piano-chords/b-flat-major
+- https://www.musical-u.com/modules/chords/chord-recognition-triads/
