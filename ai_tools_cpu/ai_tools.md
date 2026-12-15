@@ -121,6 +121,10 @@
 | https://stabledifffusion.com/stable-diffusion-3-medium            | stable-diffusion-3-medium            |
 | https://huggingface.co/spaces/sczhou/CodeFormer                   | CodeFormer image Resizer             |
 | https://imgupscaler.com/                                          | image upscaler                       |
+| https://imageprompt.org/image-prompt-generator                    | image gen                            |
+
+
+
 
 
 ### voice
@@ -462,6 +466,7 @@
 - https://www.copy.ai/tools/linkedin-headline-generator
 - https://ahrefs.com/writing-tools/paragraph-rewriter
 - https://www.imagetotext.info/
+- https://www.imagetotext.info/jpg-to-word
 
 
 ### text profanity check
