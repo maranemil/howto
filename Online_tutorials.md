@@ -984,6 +984,12 @@
 * https://www.youtube.com/watch?v=nqK3oJ682mQ  Kotlin Course For Beginners 
 * https://www.youtube.com/watch?v=soTfFFIQQ8U  Design Software Systems
 * https://www.youtube.com/watch?v=P-UIf7V7gV0  TanStack Router Course
+* https://www.youtube.com/watch?v=rCx4SCd4N-s # Microsoft Azure AI Fundamentals 
+* https://www.youtube.com/watch?v=Q-vCfijvj2w # Are Humans Really The Bottleneck In AI Coding
+* https://www.youtube.com/watch?v=NNS4a9_nY44 # TypeScript Crash Course 2027
+* https://www.youtube.com/watch?v=5tigibIvyFo # AI Agents for Beginners 
+* https://www.youtube.com/watch?v=8yE6G1Lup1s # HERMES AGENT FULL COURSE 3 HOURS
+* https://www.youtube.com/watch?v=Eq0eq3QsJ4Y # What Actually Happens After You git push CI CD
 
 #
 
