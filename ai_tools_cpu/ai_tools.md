@@ -63,8 +63,10 @@
 | https://www.toptools.ai/ |      |
 | https://aidarrel.com/    |      |
 
-# https://wanderlust.com/
-# https://doccare.de/
+
+
+- https://wanderlust.com/
+- https://doccare.de/
 
 
 
