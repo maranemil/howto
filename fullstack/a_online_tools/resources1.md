@@ -1141,6 +1141,7 @@ https://paywallreader.com/
 - https://www.reddit.com/r/Documentaries/
 - https://videolectures.net/#/
 - https://twit.tv/
+- https://vidstur.com/
 
 ------------------------------------------------------------------
 

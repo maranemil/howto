@@ -990,6 +990,24 @@
 * https://www.youtube.com/watch?v=5tigibIvyFo # AI Agents for Beginners 
 * https://www.youtube.com/watch?v=8yE6G1Lup1s # HERMES AGENT FULL COURSE 3 HOURS
 * https://www.youtube.com/watch?v=Eq0eq3QsJ4Y # What Actually Happens After You git push CI CD
+* -----------
+* https://www.youtube.com/watch?v=ZXkeWiWB4xg # Codex - Full Course for Beginners
+* https://www.youtube.com/watch?v=XpPtfB2pdio # LM Studio Full Tutorial
+* https://www.youtube.com/watch?v=lGtBPrSrnjY # Every Hermes Agent Concept Explained for Normal People
+* https://www.youtube.com/watch?v=aUVC9BwoLPg # Hermes Agent Setup
+* https://www.youtube.com/watch?v=CGaI4WC-hZs # Make You Disgustingly Good With Hermes Agent
+* https://www.youtube.com/watch?v=KZ3o4liwFCc # Hermes Memory vs Second Brain vs Skills 
+* https://www.youtube.com/watch?v=QQEgIo4Juxg # Hermes by NetworkChuck
+* https://www.youtube.com/watch?v=5WQk9WiWcYQ # 10 Hermes Agent Skills
+* https://www.youtube.com/watch?v=F0-UGRZpoO0 # Hermes Agent Apollo
+* https://www.youtube.com/watch?v=aJn5xVMKpGc # Hermes Desktop 
+* https://www.youtube.com/watch?v=bQrcJoMiJE4 # Build A Hermes Agent (2026 Edition)
+* https://www.youtube.com/watch?v=mTYxpIRK7xA # Hermes Agent - Full Course 
+* https://www.youtube.com/watch?v=Tv8mLrLtyxo # Cursor 3.0 - Full Course for Beginners
+* https://www.youtube.com/watch?v=npZSxa5GWbw # Build MCP Locally with Ollama
+* https://www.youtube.com/watch?v=gC1PyoQgR8I # How To Start A YouTube Channel With Claude AI 2027 (Full Course)
+* https://www.youtube.com/watch?v=zFw19qGAeGo # Build 3 PRODUCTION AI Agents in Python - Full Course (Agentspan)
+* https://www.youtube.com/watch?v=DGDjlGCrHB0 # build iOS & Android Apps Using Parallel AI Agents
 
 #
 

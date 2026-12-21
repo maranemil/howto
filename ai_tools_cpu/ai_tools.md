@@ -162,6 +162,9 @@
 | https://www.imagetotext.info/                       | Image 2 text    +++     | 
 | https://www.notion.so/product/ai                    | Content type generator  | 
 | https://www.wordtune.com/                           | Text rewriter           | 
+| https://www.promptcowboy.ai/                        | Prompt rewriter         | 
+
+
 
 
 ### Text Summarizer
@@ -321,6 +324,7 @@
 | https://www.pika.art/              | video gen |
 
 ### misc
+
 - https://www.perplexity.ai/ - ask anything
 - https://www.suno.ai/
 - https://lumalabs.ai/
@@ -329,6 +333,7 @@
 - https://sketch.metademolab.com/
 - https://www.futurepedia.io/
 - https://typeset.io/ - resume text
+- https://usegui.com/
 
 
 ### chatgpt 
