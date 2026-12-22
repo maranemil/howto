@@ -56,6 +56,19 @@
 - https://talkai.info/de/chat/
 - https://chatopenai.de/
 
+
+------------------------------------------------------------------
+
+## chat
+
+- https://discord.com/
+- https://matrix.org/
+- https://signal.org/
+- https://telegram.org/
+- https://meet.google.com/home
+- https://www.zoom.com/ 
+- https://www.messenger.com/
+
 ------------------------------------------------------------------
 
 ### Api viewer editor
@@ -552,6 +565,7 @@ https://maximelafarie.com/giphy-downloader/
 - https://snapedit.app/enhance
 - https://sharpen.imageonline.co/ - best
 - https://picwish.com/unblur-image-portrait
+- https://upload.disroot.org/
 
 ------------------------------------------------------------------
 
