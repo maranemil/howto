@@ -1008,6 +1008,17 @@
 * https://www.youtube.com/watch?v=gC1PyoQgR8I # How To Start A YouTube Channel With Claude AI 2027 (Full Course)
 * https://www.youtube.com/watch?v=zFw19qGAeGo # Build 3 PRODUCTION AI Agents in Python - Full Course (Agentspan)
 * https://www.youtube.com/watch?v=DGDjlGCrHB0 # build iOS & Android Apps Using Parallel AI Agents
+* https://www.youtube.com/watch?v=GIL1i7oURWo # Blood AI 
+* https://www.youtube.com/watch?v=MkN-ss2Nl10 # AI Folder System 
+* https://www.youtube.com/watch?v=-ZQHi-OiED0 # AI Agents in the Cloud workflow
+* https://www.youtube.com/watch?v=AnUH-wLTizU # deleted harness
+* https://www.youtube.com/watch?v=e3OV3LnrS7o # Master n8n
+* https://www.youtube.com/watch?v=kb2Z0mZryNI # Local AI - Full Guide to Actually Using It 
+* https://www.youtube.com/watch?v=KLRIjQHptxo # Stop Building AI Agents.
+* https://www.youtube.com/watch?v=hUCn9ZnXujQ # Build a Coding Agent Harness From an Empty Loop
+* https://www.youtube.com/watch?v=N4kxczBCJMU # Uncensored Local AI - Full Setup Guide for Beginners
+
+
 
 #
 
